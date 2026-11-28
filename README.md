@@ -133,6 +133,13 @@ Permütasyon öneminde ilk beş öznitelik: önceki kampanya sonucu, ay, yaş, b
 | `seymasena` | Bölüm 2 | [#2](https://github.com/KeremATLIHAN/Veri_Bilimleri_Vize/pull/2) |
 | `keremcanatlihan` | Bölüm 3 | [#3](https://github.com/KeremATLIHAN/Veri_Bilimleri_Vize/pull/3) |
 
+## Video sunumları
+
+- **Bölüm 3 – Veri Küpü ve Birliktelik Analizi**
+  - **Hazırlayan:** Kerem Can Atlıhan
+  - **Video:** [Google Drive üzerinden izle](https://drive.google.com/drive/folders/1SXgSUYGzuePRDDISrtku4LL9u9sSSri7)
+
+    
 ## Sınırlılıklar ve Proje 2
 
 Veriler tek bir bankanın geçmiş kayıtlarına dayanmaktadır; müşteri kimliği ve tam tarih bulunmadığından kişi bazlı bölme ve bağımlılık kontrolü yapılamamaktadır. Geliştirme ve ileri dönem prevalans farkı AP kıyaslarının yorumunu sınırlar. Birliktelik eşikleri keşifseldir, güven aralıkları kural seçiminin iyimserliğini kapsamaz ve ileri dönem öznitelik önemleri nedensel etki göstermez.
@@ -150,3 +157,4 @@ Proje 2 kapsamında önceki deney protokolü, model ve anlamsal temiz veri aktar
 - [Scikit-learn](https://scikit-learn.org/) ve [WEKA](https://waikato.github.io/weka-wiki/) dokümantasyonu.
 
 Üyelerin bölüm sorumlulukları ve mevcut bireysel katkı/yapay zekâ kullanım beyanları notebook'ta yer almaktadır.
+
